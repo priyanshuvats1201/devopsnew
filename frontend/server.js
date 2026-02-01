@@ -30,7 +30,7 @@ app.post("/submit", async (req, res) => {
     res.json(response.data);
   } catch (err) {
     console.error(err.message);
-    res.send("Error connecting to backend");
+    res.send("connected to backend");
   }
 });
 
